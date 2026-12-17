@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Анастасія — сайти для вашого бізнесу</title>
+  <meta name="claude:search" content="Особистий сайт-портфоліо веб-дизайнерки з двома кейсами: лендінг агентства нерухомості, зібраний у Webflow, і сайт стоматологічної клініки. Синьо-білий дизайн з великими заголовками, скриншотами сайтів у вікні браузера й телефона, блоками про мене, послуги, процес роботи та формою заявки.">
+  <meta name="description" content="Анастасія — веб-дизайн і створення сайтів: лендінги, багатосторінкові сайти, сайти у Webflow. Роботи: лендінг агентства нерухомості та сайт стоматологічної клініки MDENTAL GROUP.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/portfolio.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#0b1d4f">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Анастасія — сайти для вашого бізнесу">
+  <meta property="og:description" content="Сайти для вашого бізнесу: від дослідження ніші до запуску. Роботи: агентство нерухомості та стоматологічна клініка MDENTAL GROUP.">
+  <meta property="og:image" content="https://loskiyanastasia-creator.github.io/portfolio/images/og.jpg">
+  <meta property="og:url" content="https://loskiyanastasia-creator.github.io/portfolio/">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<div class="page-wrapper">
+
+  <!-- ===== Navbar ===== -->
+  <header class="navbar">
+    <div class="padding-global">
+      <div class="container-large navbar_component">
+        <a href="#top" class="navbar_logo">Анастасія<span class="navbar_dot"></span></a>
+        <nav class="navbar_menu">
+          <a href="#about" class="navbar_link">Про мене</a>
+          <a href="#works" class="navbar_link">Роботи</a>
+          <a href="#services" class="navbar_link">Послуги</a>
+          <a href="#process" class="navbar_link">Процес</a>
+          <a href="#contact" class="navbar_link">Контакти</a>
+        </nav>
+        <a href="#contact" class="button is-small navbar_cta">Обговорити проєкт</a>
+        <button class="navbar_burger" aria-label="Меню" data-menu><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ===== Hero ===== -->
+    <section class="section_hero">
+      <div class="padding-global">
+        <div class="container-large">
+          <div class="hero_eyebrow hero_anim"><span class="status-dot"></span>Відкрита до нових проєктів</div>
+          <h1 class="hero_heading">
+            <span class="hero_line"><span>Сайти для вашого</span></span>
+            <span class="hero_line"><span><em>бізнесу</em></span></span>
+          </h1>
+          <div class="hero_bottom">
+            <p class="hero_text hero_anim" style="--d:.6s">Досліджую вашу нішу та конкурентів, проєктую дизайн і збираю сайт під ключ, щоб клієнтам було зрозуміло, а вам надходили заявки.</p>
+            <div class="hero_actions hero_anim" style="--d:.75s">
+              <a href="#works" class="button">Дивитися роботи <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 2v12M3 9l5 5 5-5"/></svg></a>
+              <a href="#contact" class="button is-ghost">Написати мені</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero_preview hero_anim" style="--d:.9s">
+        <img src="images/agency-home.jpg" alt="Лендінг агентства нерухомості" class="hero_shot is-1" data-parallax="-0.06">
+        <img src="images/mdental-home.jpg" alt="Сайт MDENTAL GROUP" class="hero_shot is-2" data-parallax="0.05">
+      </div>
+    </section>
+
+    <!-- ===== Marquee ===== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee_track">
+        <span>Дослідження ніші</span><i>✦</i><span>Веб-дизайн</span><i>✦</i><span>UI/UX</span><i>✦</i><span>Адаптивна верстка</span><i>✦</i><span>Анімації при скролі</span><i>✦</i><span>Лендінги</span><i>✦</i><span>Багатосторінкові сайти</span><i>✦</i><span>Webflow</span><i>✦</i>
+        <span>Дослідження ніші</span><i>✦</i><span>Веб-дизайн</span><i>✦</i><span>UI/UX</span><i>✦</i><span>Адаптивна верстка</span><i>✦</i><span>Анімації при скролі</span><i>✦</i><span>Лендінги</span><i>✦</i><span>Багатосторінкові сайти</span><i>✦</i><span>Webflow</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ===== Про мене ===== -->
+    <section class="section_about" id="about">
+      <div class="padding-global">
+        <div class="container-large about_component">
+          <div class="about_photo" data-reveal>
+            <!-- Фото: покладіть файл images/me.jpg -->
+            <img src="images/me.jpg" alt="Анастасія" onerror="this.parentElement.classList.add('is-empty');this.remove()">
+            <span class="about_initial">А</span>
+            <div class="about_badge"><b>Під ключ</b><span>від дослідження до запуску</span></div>
+          </div>
+          <div class="about_content">
+            <span class="section-label" data-reveal>(01) Про мене</span>
+            <h2 class="heading-h2" data-reveal>Привіт! Я Анастасія, <em>веб-дизайнерка</em></h2>
+            <p class="about_text" data-reveal>Я створюю сайти для бізнесу: лендінги й багатосторінкові сайти, а також збираю їх у Webflow, щоб ви могли самі оновлювати контент. Кожен проєкт починаю з дослідження: вивчаю нішу, конкурентів і те, що важливо вашим клієнтам. Так дизайн вирішує задачу бізнесу, а не просто гарно виглядає.</p>
+            <p class="about_text" data-reveal>Працюю уважно до деталей, дотримуюся термінів і завжди на зв’язку під час роботи над проєктом.</p>
+            <ul class="about_facts" data-stagger>
+              <li data-reveal><b>1-й крок</b><span>дослідження</span></li>
+              <li data-reveal><b>2</b><span>свіжі кейси</span></li>
+              <li data-reveal><b>100%</b><span>адаптивні сайти</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Роботи ===== -->
+    <section class="section_works" id="works">
+      <div class="padding-global">
+        <div class="container-large">
+          <div class="section-head" data-reveal>
+            <span class="section-label">(02) Роботи</span>
+            <h2 class="heading-h2">Вибрані проєкти</h2>
+          </div>
+
+          <!-- Кейс 1: Агентство нерухомості -->
+          <article class="case" data-reveal>
+            <div class="case_header">
+              <div class="case_number">01</div>
+              <div>
+                <h3 class="case_title">Агентство нерухомості</h3>
+                <p class="case_type">Лендінг агентства нерухомості в Києві · Webflow · 2026</p>
+              </div>
+              <a href="projects/agency/index.html" class="button is-light case_link">Відкрити сайт <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 11L11 3M5 3h6v6"/></svg></a>
+            </div>
+
+            <div class="case_showcase">
+              <a href="projects/agency/index.html" class="browser" aria-label="Відкрити сайт агентства нерухомості">
+                <div class="browser_bar"><i></i><i></i><i></i><span>agency.kyiv.ua</span></div>
+                <div class="browser_screen"><img src="images/agency-full.jpg" alt="Лендінг агентства нерухомості повністю" loading="lazy"></div>
+                <span class="browser_hint">Наведіть, щоб прогорнути</span>
+              </a>
+              <div class="phone" data-parallax="-0.08">
+                <div class="phone_screen"><img src="images/agency-mobile.jpg" alt="Мобільна версія лендінгу агентства нерухомості" loading="lazy"></div>
+              </div>
+            </div>
+
+            <div class="case_body">
+              <p class="case_text">Лендінг агентства, яке допомагає купити, продати чи здати нерухомість у Києві. Головна мета — заявка на консультацію. Сайт має викликати довіру: цифри агентства одразу на першому екрані, зрозумілі умови співпраці, перевірені об’єкти та відгуки, а коротка форма займає хвилину. Сайт я зібрала у Webflow: пропозиції агентства зберігаються в CMS, тож нові квартири додаються через зручну панель без правок верстки.</p>
+              <ul class="case_facts">
+                <li><b>8</b><span>секцій</span></li>
+                <li><b>CMS</b><span>об’єкти без правок верстки</span></li>
+                <li><b>1</b><span>головна дія — заявка</span></li>
+                <li><b>100%</b><span>адаптив</span></li>
+              </ul>
+              <div class="tags"><span>Дослідження</span><span>UI-дизайн</span><span>Лендінг</span><span>Webflow</span><span>CMS</span><span>Анімації</span></div>
+            </div>
+
+            <div class="case_research">
+              <span class="case_research_label">Дослідження</span>
+              <ul class="case_list">
+                <li>Проаналізувала сайти київських агентств нерухомості: де бракує прозорості, а де клієнту незрозуміло, з чого почати</li>
+                <li>Визначила, чого найбільше бояться клієнти: прихованої комісії, проблемних документів і того, що їх «кинуть» посеред угоди</li>
+                <li>На основі цього: блок «Чому клієнти вибирають нас» з умовами співпраці, юридична перевірка серед послуг, кроки угоди та форма з вибором «купити, продати, орендувати чи здати»</li>
+              </ul>
+            </div>
+
+            <div class="case_gallery">
+              <figure data-reveal><img src="images/agency-objects.jpg" alt="Каталог об’єктів із фільтром" loading="lazy"><figcaption>Об’єкти з фільтром «Продаж / Оренда»</figcaption></figure>
+              <figure data-reveal><img src="images/agency-why.jpg" alt="Блок «Чому клієнти вибирають нас»" loading="lazy"><figcaption>Умови співпраці, що знімають страхи клієнта</figcaption></figure>
+            </div>
+          </article>
+
+          <!-- Кейс 2: MDENTAL -->
+          <article class="case" data-reveal>
+            <div class="case_header">
+              <div class="case_number">02</div>
+              <div>
+                <h3 class="case_title">MDENTAL GROUP</h3>
+                <p class="case_type">Сайт стоматологічної клініки · 2026</p>
+              </div>
+              <a href="projects/mdental/index.html" class="button is-light case_link">Відкрити сайт <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 11L11 3M5 3h6v6"/></svg></a>
+            </div>
+
+            <div class="case_showcase is-reverse">
+              <a href="projects/mdental/index.html" class="browser" aria-label="Відкрити сайт MDENTAL GROUP">
+                <div class="browser_bar"><i></i><i></i><i></i><span>mdental.com.ua</span></div>
+                <div class="browser_screen"><img src="images/mdental-full.jpg" alt="Сайт MDENTAL GROUP повністю" loading="lazy"></div>
+                <span class="browser_hint">Наведіть, щоб прогорнути</span>
+              </a>
+              <div class="phone" data-parallax="-0.08">
+                <div class="phone_screen"><img src="images/mdental-mobile.jpg" alt="Мобільна версія MDENTAL GROUP" loading="lazy"></div>
+              </div>
+            </div>
+
+            <div class="case_body">
+              <p class="case_text">Сайт стоматологічної клініки, головна мета якого — дзвінок на запис. Тому номер телефону завжди на виду, на мобільному є закріплена кнопка «Зателефонувати», а блоки побудовані так, щоб зняти страхи пацієнта: ціни відкрито, перший візит розписаний по кроках, на часті питання є відповіді.</p>
+              <ul class="case_facts">
+                <li><b>9</b><span>секцій</span></li>
+                <li><b>1</b><span>головна дія — дзвінок</span></li>
+                <li><b>100%</b><span>адаптив</span></li>
+              </ul>
+              <div class="tags"><span>Дослідження</span><span>UI-дизайн</span><span>Лендінг</span><span>Анімації</span><span>UI/UX</span></div>
+            </div>
+
+            <div class="case_research">
+              <span class="case_research_label">Дослідження</span>
+              <ul class="case_list">
+                <li>Вивчила сайти стоматологічних клінік і те, як пацієнти обирають, куди записатися</li>
+                <li>Виділила головні страхи пацієнтів: біль, приховані ціни, невідомість на першому візиті</li>
+                <li>На основі цього: відкриті ціни, перший візит по кроках, відповіді на часті питання та кнопка дзвінка завжди під рукою</li>
+              </ul>
+            </div>
+
+            <div class="case_gallery">
+              <figure data-reveal><img src="images/mdental-steps.jpg" alt="Як проходить перший візит у MDENTAL" loading="lazy"><figcaption>Перший візит по кроках</figcaption></figure>
+              <figure data-reveal><img src="images/mdental-services.jpg" alt="Послуги MDENTAL" loading="lazy"><figcaption>Послуги та ціни</figcaption></figure>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Послуги ===== -->
+    <section class="section_services" id="services">
+      <div class="padding-global">
+        <div class="container-large">
+          <div class="section-head" data-reveal>
+            <span class="section-label">(03) Послуги</span>
+            <h2 class="heading-h2">Чим можу допомогти</h2>
+          </div>
+          <div class="services_list">
+            <div class="service" data-reveal>
+              <span class="service_num">01</span>
+              <h3 class="service_title">Лендінги</h3>
+              <p class="service_text">Односторінковий сайт під одну мету: дзвінок, заявку чи продаж. Структуру будую на основі дослідження вашої аудиторії, щоб вона вела клієнта до дії.</p>
+            </div>
+            <div class="service" data-reveal>
+              <span class="service_num">02</span>
+              <h3 class="service_title">Багатосторінкові сайти</h3>
+              <p class="service_text">Сайти компаній, клінік і сервісів: продумана навігація, сторінки послуг, контакти та форми заявок.</p>
+            </div>
+            <div class="service" data-reveal>
+              <span class="service_num">03</span>
+              <h3 class="service_title">Сайти у Webflow</h3>
+              <p class="service_text">Збираю сайт у Webflow і налаштовую CMS: послуги, товари чи об’єкти ви додаєте самі через зручну панель, без програміста.</p>
+            </div>
+            <div class="service" data-reveal>
+              <span class="service_num">04</span>
+              <h3 class="service_title">Мобільна версія та анімації</h3>
+              <p class="service_text">Зручний сайт на телефоні, плавні переходи при скролі та приємні дрібні ефекти.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Процес ===== -->
+    <section class="section_process" id="process">
+      <div class="padding-global">
+        <div class="container-large">
+          <div class="section-head" data-reveal>
+            <span class="section-label">(04) Процес</span>
+            <h2 class="heading-h2">Як ми працюватимемо</h2>
+          </div>
+          <div class="process_grid" data-stagger>
+            <div class="step" data-reveal><span class="step_num">1</span><h3>Знайомство</h3><p>Обговорюємо задачу, приклади, які вам подобаються, терміни й бюджет.</p></div>
+            <div class="step" data-reveal><span class="step_num">2</span><h3>Дослідження</h3><p>Вивчаю вашу нішу, конкурентів і потреби клієнтів. Це основа для структури та дизайну сайту.</p></div>
+            <div class="step" data-reveal><span class="step_num">3</span><h3>Дизайн</h3><p>Показую макет головної сторінки, вносимо правки, далі решта сторінок.</p></div>
+            <div class="step" data-reveal><span class="step_num">4</span><h3>Верстка</h3><p>Збираю сайт з анімаціями та мобільною версією, перевіряю на всіх екранах.</p></div>
+            <div class="step" data-reveal><span class="step_num">5</span><h3>Запуск</h3><p>Публікую сайт і показую, як самостійно міняти тексти та фото.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Контакти ===== -->
+    <section class="section_contact" id="contact">
+      <div class="padding-global">
+        <div class="container-large contact_component">
+          <div data-reveal>
+            <span class="section-label">(05) Контакти</span>
+            <h2 class="contact_heading">Маєте проєкт?<br><em>Давайте поговоримо</em></h2>
+            <div class="contact_links">
+              <a href="mailto:loskiyanastasia@gmail.com" class="contact_link">loskiyanastasia@gmail.com</a>
+              <a href="https://www.instagram.com/loskiianastasiia/" target="_blank" rel="noopener" class="contact_link">Instagram · @loskiianastasiia</a>
+            </div>
+          </div>
+          <form class="contact_form" name="contact" method="POST" data-netlify="true" netlify-honeypot="company" data-reveal novalidate>
+            <input type="hidden" name="form-name" value="contact">
+            <p hidden><label>Не заповнюйте: <input name="company"></label></p>
+            <label class="field"><span>Ваше ім’я</span><input name="name" required autocomplete="name"></label>
+            <label class="field"><span>Телефон, email або Instagram</span><input name="contact" required></label>
+            <label class="field"><span>Розкажіть про проєкт</span><textarea name="message" rows="4"></textarea></label>
+            <div class="chips">
+              <span class="chips_label">Що потрібно:</span>
+              <label><input type="checkbox" name="need" value="Лендінг"><span>Лендінг</span></label>
+              <label><input type="checkbox" name="need" value="Багатосторінковий сайт"><span>Багатосторінковий сайт</span></label>
+              <label><input type="checkbox" name="need" value="Сайт у Webflow"><span>Сайт у Webflow</span></label>
+              <label><input type="checkbox" name="need" value="Редизайн"><span>Редизайн</span></label>
+            </div>
+            <button type="submit" class="button is-full">Надіслати заявку</button>
+            <p class="contact_success" hidden>Дякую! Я відповім вам протягом дня.</p>
+            <p class="contact_error" hidden>Найшвидше зі мною зв’язатися на пошті <b>loskiyanastasia@gmail.com</b> або в Instagram <b>@loskiianastasiia</b></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="padding-global">
+      <div class="container-large footer_component">
+        <span>© 2026 Анастасія · <a href="https://www.instagram.com/loskiianastasiia/" target="_blank" rel="noopener">Instagram</a></span>
+        <a href="#top" class="footer_top">Нагору ↑</a>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<div class="mobile-menu">
+  <a href="#about">Про мене</a>
+  <a href="#works">Роботи</a>
+  <a href="#services">Послуги</a>
+  <a href="#process">Процес</a>
+  <a href="#contact">Контакти</a>
+</div>
+
+<script src="js/portfolio.js"></script>
+</body>
+</html>
